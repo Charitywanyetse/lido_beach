@@ -1,0 +1,59 @@
+.restaurant-page {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.restaurant-page h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.restaurant-page img {
+  width: 50%;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.restaurant-page p {
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.restaurant-page h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.restaurant-page ul {
+  list-style: disc inside;
+  margin-bottom: 1.5rem;
+}
+
+.restaurant-page button {
+  background-color: #22c55e; /* green-500 */
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.restaurant-page button:hover {
+  background-color: #16a34a; /* green-600 */
+}
+
+.restaurant-page .back-link {
+  display: block;
+  margin-top: 1.5rem;
+  color: #3b82f6; /* blue-500 */
+  text-decoration: none;
+}
+
+.restaurant-page .back-link:hover {
+  text-decoration: underline;
+}

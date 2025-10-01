@@ -1,0 +1,59 @@
+.accommodation-page {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.accommodation-page h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.accommodation-page img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.accommodation-page p {
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.accommodation-page h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.accommodation-page ul {
+  list-style: square inside;
+  margin-bottom: 1.5rem;
+}
+
+.accommodation-page button {
+  background-color: #2563eb; /* blue-600 */
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.accommodation-page button:hover {
+  background-color: #1e3a8a; /* blue-800 */
+}
+
+.accommodation-page .back-link {
+  display: block;
+  margin-top: 1.5rem;
+  color: #9333ea; /* purple-600 */
+  text-decoration: none;
+}
+
+.accommodation-page .back-link:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,45 @@
+.watersports-page {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.watersports-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #065f46; /* greenish blue */
+}
+
+.watersports-page img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.watersports-page p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.watersports-page button {
+  background-color: #10b981;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.watersports-page button:hover {
+  background-color: #059669;
+}
+
+.back-link {
+  display: block;
+  margin-top: 1.5rem;
+  color: #10b981;
+  text-decoration: none;
+}
