@@ -20,7 +20,8 @@ import Guided_tours from "./services/Guided_tours";
 
 // Booking & Contact
 import Booking from "./booking/Booking";
-import Contact from "./contact/Contact";
+import Contact from "./components/contact/Contact";
+import About from "./About/About";
 
 const App = () => {
   return (
@@ -35,6 +36,7 @@ const App = () => {
             element={
               <>
                 <Services />
+                <About/>
                 <Title subTitle="TESTIMONIALS" title="What People Say" />
                 <Testmonials />
               </>
