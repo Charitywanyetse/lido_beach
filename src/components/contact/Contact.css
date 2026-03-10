@@ -1,98 +1,105 @@
-/* src/contact/Contact.css */
+/* Contact.css */
 
-
-div.contact-container {
+/* Container for the entire contact page */
+.contact-container {
   max-width: 600px;
-  margin: 3rem auto;
-  padding: 2rem;
-  background: #fff;
-  border-radius: 12px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f8f9fa; /* light background */
+  border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  text-align: center;
 }
 
-/* .contact-container {
-  max-width: 600px;
-  margin: 3rem auto;
-  padding: 2rem;
-  background: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
-  text-align: center;
+/* Service image */
+.contact-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 20px 0;
 }
 
-.contact-container h1 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-  color: #2c3e50;
-}
-
+/* Paragraph description */
 .contact-container p {
-  margin-bottom: 2rem;
-  font-size: 1.1rem;
-  color: #555;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 30px;
 }
 
+/* Form styling */
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 15px;
   text-align: left;
 }
 
+/* Form labels */
 .contact-form label {
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-  display: block;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 5px;
   color: #333;
 }
 
+/* Form inputs and textarea */
 .contact-form input,
 .contact-form textarea {
-  width: 100%;
-  padding: 0.8rem 1rem;
+  padding: 10px;
   border: 1px solid #ccc;
-  border-radius: 8px;
-  font-size: 1rem;
-  outline: none;
-  transition: 0.3s;
+  border-radius: 5px;
+  font-size: 14px;
+  width: 100%;
+  resize: vertical;
+  transition: border 0.3s;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: #3498db;
-  box-shadow: 0 0 4px rgba(52, 152, 219, 0.3);
+  border-color: #0077b6;
+  outline: none;
 }
 
-.contact-form textarea {
-  min-height: 120px;
-  resize: vertical;
-}
-
+/* Submit button */
 .contact-form button {
-  background: #3498db;
+  padding: 12px;
+  background-color: #0077b6;
   color: #fff;
-  padding: 0.9rem;
+  font-weight: 500;
   border: none;
-  border-radius: 8px;
-  font-size: 1rem;
-  font-weight: 600;
+  border-radius: 5px;
   cursor: pointer;
-  transition: background 0.3s;
+  transition: background-color 0.3s;
 }
 
 .contact-form button:hover {
-  background: #2980b9;
+  background-color: #005f8d;
 }
 
+/* Back to Services link */
 .contact-back {
   display: inline-block;
-  margin-top: 1.5rem;
-  color: #3498db;
+  margin-top: 20px;
+  color: #0077b6;
   text-decoration: none;
   font-weight: 500;
+  transition: color 0.3s;
 }
 
 .contact-back:hover {
-  text-decoration: underline;
-} */
+  color: #005f8d;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 30px 15px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 14px;
+  }
+}

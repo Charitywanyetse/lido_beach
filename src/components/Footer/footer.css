@@ -1,0 +1,72 @@
+/* Make sure the footer touches the extreme left & right */
+.footer {
+  width: 100vw;              /* Full viewport width */
+  background: #0077b6;       /* same blue as navbar */
+  color: white;
+  padding: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+  margin: 0;
+  left: 0;
+  position: relative;
+}
+
+/* Prevent the parent page from restricting width */
+.footer,
+.footer * {
+  max-width: 100% !important;
+}
+
+/* Footer inner layout */
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 10px;
+  color: #ffddaa; /* beach sand color */
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 5px 0;
+}
+
+.footer-section ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #ffddaa;
+}
+
+/* Footer bottom text */
+.footer-bottom {
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.4);
+  padding-top: 10px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Ensure body does NOT add unwanted side margins */
+body {
+  margin: 0;
+  padding: 0;
+}
+

@@ -19,11 +19,27 @@ nav {
     border-radius: 10px;
 }
 
+/* Hamburger icon */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger .bar {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+}
+
 nav ul {
     margin: 0;
     padding: 0;
     display: flex;
     align-items: center;
+    transition: max-height 0.3s ease-in-out;
 }
 
 nav ul li {
@@ -50,7 +66,7 @@ nav ul li a:hover {
     background-color: #ff6f61; /* coral */
     color: #fff;
     border: none;
-    border-radius: 5px;
+    border-radius: 12px;
     cursor: pointer;
     font-weight: 500;
     transition: 0.3s;
@@ -62,6 +78,10 @@ nav ul li a:hover {
 
 /* Responsive for tablets and phones */
 @media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
     nav {
         flex-direction: column;
         height: auto;
@@ -72,11 +92,18 @@ nav ul li a:hover {
         flex-direction: column;
         width: 100%;
         margin-top: 10px;
+        max-height: 0;
+        overflow: hidden;
+    }
+
+    nav ul.open {
+        max-height: 500px; /* show menu when open */
     }
 
     nav ul li {
         margin: 10px 0;
         font-size: 16px;
+        text-align: center;
     }
 
     .btn {
