@@ -1,105 +1,192 @@
 /* Contact.css */
 
-/* Container for the entire contact page */
-.contact-container {
-  max-width: 600px;
-  margin: 0 auto;
-  padding: 40px 20px;
-  text-align: center;
-  background-color: #f8f9fa; /* light background */
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+.contact-page {
+  padding: 100px 20px 60px;   /* increased top padding: 100px */
+  background: #f5f7fa;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
-/* Service image */
-.contact-image {
+.contact-page .container {
+  max-width: 700px;
   width: 100%;
-  max-height: 300px;
-  object-fit: cover;
-  border-radius: 10px;
-  margin: 20px 0;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 20px 35px -8px rgba(0, 20, 30, 0.15);
+  padding: 50px 40px;
 }
 
-/* Paragraph description */
-.contact-container p {
-  font-size: 16px;
-  color: #333;
-  margin-bottom: 30px;
+/* Main heading (Contact Us) – darker and bolder */
+.contact-page h1 {
+  font-size: 2.8rem;
+  font-weight: 800;           /* bolder */
+  color: #0a1c2a;             /* very dark blue/black */
+  margin: 0 0 8px 0;
+  text-align: center;
 }
 
-/* Form styling */
+/* Subheading (intro text) – darker, more readable */
+.contact-page .container > p {
+  text-align: center;
+  color: #1e2f3d;             /* darker than before */
+  margin-bottom: 40px;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+/* Contact info section – more contrast */
+.contact-info {
+  background: #e8f0f7;        /* slightly darker background */
+  border-radius: 20px;
+  padding: 35px 30px;
+  margin-bottom: 45px;
+  border: 1px solid #cbd5e1;  /* subtle border for definition */
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0a1c2a;
+  margin: 0 0 25px 0;
+  text-align: center;
+}
+
+.contact-info p {
+  font-size: 1.2rem;
+  color: #1a2b3a;             /* much darker */
+  margin: 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  line-height: 1.6;
+}
+
+/* Icons – make them stand out */
+.contact-info p::before {
+  font-size: 1.6rem;
+  min-width: 35px;
+  text-align: center;
+  color: #2b7a8a;             /* accent color for icons */
+}
+
+.contact-info p:nth-of-type(1)::before { content: "📍"; }
+.contact-info p:nth-of-type(2)::before { content: "📞"; }
+.contact-info p:nth-of-type(3)::before { content: "✉️"; }
+
+/* Form title – darker and bolder */
+.contact-form h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0a1c2a;
+  margin: 0 0 30px 0;
+  text-align: center;
+  position: relative;
+}
+
+.contact-form h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #2b7a8a;
+  border-radius: 2px;
+  margin: 12px auto 0;
+}
+
+/* Form fields – darker placeholder text */
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 15px;
-  text-align: left;
+  gap: 20px;
 }
 
-/* Form labels */
-.contact-form label {
-  font-weight: 500;
-  display: flex;
-  flex-direction: column;
-  margin-bottom: 5px;
-  color: #333;
-}
-
-/* Form inputs and textarea */
 .contact-form input,
 .contact-form textarea {
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  font-size: 14px;
   width: 100%;
-  resize: vertical;
-  transition: border 0.3s;
+  padding: 16px 20px;
+  border: 2px solid #d1d9e6;   /* slightly darker border */
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-family: inherit;
+  transition: all 0.2s ease;
+  background: #ffffff;
+  color: #1e2f3d;              /* input text color */
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: #0077b6;
   outline: none;
+  border-color: #2b7a8a;
+  box-shadow: 0 0 0 4px rgba(43, 122, 138, 0.15);
 }
 
-/* Submit button */
+/* Placeholder – darker so it's readable */
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #5f7485;               /* much darker placeholder */
+  opacity: 1;
+  font-weight: 400;
+}
+
+/* Submit button – keep as is or enhance */
 .contact-form button {
-  padding: 12px;
-  background-color: #0077b6;
-  color: #fff;
-  font-weight: 500;
+  background: #2b7a8a;
+  color: white;
   border: none;
-  border-radius: 5px;
+  padding: 18px 28px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  border-radius: 40px;
   cursor: pointer;
-  transition: background-color 0.3s;
+  transition: background 0.2s, transform 0.1s;
+  margin-top: 15px;
+  letter-spacing: 0.5px;
+  border: none;
 }
 
 .contact-form button:hover {
-  background-color: #005f8d;
+  background: #1e5f6e;
 }
 
-/* Back to Services link */
-.contact-back {
-  display: inline-block;
-  margin-top: 20px;
-  color: #0077b6;
-  text-decoration: none;
-  font-weight: 500;
-  transition: color 0.3s;
+.contact-form button:active {
+  transform: scale(0.98);
 }
 
-.contact-back:hover {
-  color: #005f8d;
-}
-
-/* Responsive for mobile */
-@media (max-width: 768px) {
-  .contact-container {
-    padding: 30px 15px;
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .contact-page {
+    padding: 80px 15px 40px;    /* still good top padding on mobile */
   }
 
-  .contact-form input,
-  .contact-form textarea {
-    font-size: 14px;
+  .contact-page .container {
+    padding: 35px 20px;
+  }
+
+  .contact-page h1 {
+    font-size: 2.2rem;
+  }
+
+  .contact-info {
+    padding: 25px 15px;
+  }
+
+  .contact-info h2 {
+    font-size: 1.7rem;
+  }
+
+  .contact-info p {
+    font-size: 1rem;
+  }
+
+  .contact-form h2 {
+    font-size: 1.8rem;
+  }
+
+  .contact-form button {
+    font-size: 1.1rem;
+    padding: 16px;
   }
 }

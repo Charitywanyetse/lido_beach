@@ -69,4 +69,16 @@ body {
   margin: 0;
   padding: 0;
 }
-
+footer {
+  padding-bottom: 30px;   /* adds space inside the footer at the bottom */
+  /* or margin-bottom: 30px; if you want space outside the footer */
+}
+.footer .footer-content {
+  max-width: 1200px;           /* same as navbar's inner container */
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}

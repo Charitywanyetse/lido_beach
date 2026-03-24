@@ -34,3 +34,22 @@ a{
   color: #ff6f61;
   border: 1px solid #ff6f61;
 }
+
+/* App.css or index.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+}
+
+/* Ensure the main container has some breathing room */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.container {
+ 
+  padding-top: 180px; /* Adjust to match navbar height */
+}

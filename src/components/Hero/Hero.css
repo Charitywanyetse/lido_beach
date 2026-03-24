@@ -26,3 +26,17 @@
     line-height: 1.4;
     color: white;
 }
+/* .hero {
+  width: 100%;
+  min-height: 100vh;
+  background: ;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+.hero-text p{
+  text-align: center;
+  
+}

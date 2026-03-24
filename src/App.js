@@ -21,9 +21,18 @@ import WaterSports from "./services/Water_sport";
 import KidsZone from "./services/Kids_zone";
 import Beach from "./services/Beach";
 import GuidedTours from "./services/Guided_tours";
+import ServiceCategories from "./ServiceCategories";
 
 // Booking component
-import Booking from "./booking/Booking";                   // Booking.js inside booking folder
+import Booking from "./booking/Booking";     
+              // Booking.js inside booking folder
+// NEW: Testimonials
+import Testmonials from "./components/Testmonials/testmonials";
+
+// Contact pages
+import GeneralContact from "./components/contact/general_contact";   // general page
+import ContactPage from "./components/contact/Contact";                    // service‑specific (existing)
+
 
 // Note: Testimonials component is missing from your structure.
 // If you have a Testimonials section, you'll need to create it or adjust the route.
@@ -45,6 +54,9 @@ const App = () => {
                 <Gallery />
                 {/* <Testimonials />  – uncomment when Testimonials exists */}
                 <Contact />
+                 <ServiceCategories />
+                <Testmonials />   {/* optional preview */}
+                <GeneralContact /> {/* optional preview */}
               </>
             }
           />
@@ -53,7 +65,9 @@ const App = () => {
           <Route path="/services" element={<Services />} />
           <Route path="/about" element={<About />} />
           <Route path="/gallery" element={<Gallery />} />
-          {/* <Route path="/testimonials" element={<Testimonials />} /> */}
+          <Route path="/testmonials" element={<Testmonials />} />
+          <Route path="/contact/:serviceId" element={<ContactPage />} />
+          <Route path="/contact" element={<GeneralContact />} />
           <Route path="/contact" element={<Contact />} />
 
           {/* SUB‑SERVICE PAGES */}
